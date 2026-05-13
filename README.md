@@ -58,3 +58,31 @@ This crossover type is good for real-valued genomes.
 1. https://www.researchgate.net/publication/286952225_A_heuristic_crossover_for_portfolio_selection
 2. https://pdfs.semanticscholar.org/9888/061ea3326ff9b41c807ed21f0c10463b7879.pdf
 3. https://www.math.kth.se/matstat/seminarier/reports/M-exjobb12/121008.pdf
+
+## Dashboard de reclamações de mercado
+
+Este repositório também inclui um app em Streamlit para analisar uma planilha de reclamações de mercado. A planilha esperada deve ter, no mínimo, as seguintes informações:
+
+1. Nome do produto.
+2. Data da reclamação.
+3. Motivo reclamado.
+
+O app permite mapear essas colunas na barra lateral após o upload do arquivo, então os nomes das colunas na planilha podem variar.
+
+### Gráficos disponíveis
+
+- 3 gráficos de variação das quantidades reclamadas por tipo de reclamação: mensal, trimestral e semestral.
+- Gráficos de variação das quantidades reclamadas dos produtos mais reclamados, com recortes Top 10 e Top 5, também nas visões mensal, trimestral e semestral.
+- Gráfico de Pareto geral usando todos os dados da planilha.
+- Um gráfico de Pareto para cada trimestre existente na base.
+
+### Como executar
+
+Instale as dependências e rode o app:
+
+```bash
+python -m pip install -r requirements.txt
+streamlit run app_reclamacoes.py
+```
+
+Depois, carregue um arquivo `.csv`, `.xlsx` ou `.xls` e confira se o mapeamento das colunas está correto.
